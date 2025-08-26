@@ -1,0 +1,13 @@
+# Core app
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+plotly>=5.23
+openpyxl>=3.1
+python-dateutil>=2.9
+
+# Optional — enable click-to-filter charts
+streamlit-plotly-events>=0.0.6
+
+# Optional — enable PNG export for charts
+kaleido>=0.2.1
